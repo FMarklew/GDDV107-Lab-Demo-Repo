@@ -13,4 +13,18 @@ public class FordScript : MonoBehaviour
     {
         
     }
+
+
+
+
+
+    public void Dimitriisucks()
+    {
+
+
+
+    }
+
+
+
 }
