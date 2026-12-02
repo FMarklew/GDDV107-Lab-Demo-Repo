@@ -8,11 +8,8 @@ public class FordScript : MonoBehaviour
 		Debug.Log("Gavin is a sausage!");
 	}
 
-	// Update is called once per frame
-	void Update()
+	private void NewFunction()
 	{
 
 	}
-
-
 }
