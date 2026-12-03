@@ -12,4 +12,9 @@ public class FordScript : MonoBehaviour
 	{
 
 	}
+
+	private void OtherNewFunction()
+	{
+		Debug.Log("Something important");
+	}
 }
